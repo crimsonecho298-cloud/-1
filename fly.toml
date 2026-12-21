@@ -1,16 +1,22 @@
-app = "151"
-primary_region = "fra"
+# fly.toml app configuration file generated for 152 on 2026-12-21T20:43:05Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
 
+app = '152'
+primary_region = 'iad'
+
+[build]
 [env]
-  PORT = "8080"
+  PORT = '8080'
 
 [http_service]
   internal_port = 8080
   force_https = true
-  auto_stop_machines = "stop"
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 0
 
 [[vm]]
-  size = "shared-cpu-1x"
-  memory = "512mb"
+  size = 'shared-cpu-1x'
+  memory = '512mb'
